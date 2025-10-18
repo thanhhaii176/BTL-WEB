@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+.header {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.logo {
+    height: 50px;
+}
+.menu {
+    list-style: none;
+    background-color: black;
+    color: white;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+.has-sub:hover .submenu {
+    display: block;
+}
+.submenu {
+    display: none;
+    position: absolute;
+    background-color: white;
+    color: black;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    top: 100%;
+    left: 0;
+    width: 180px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.submenu li {
+    padding: 10px;
+}
+.menu > li {
+    padding: 15px 25px;
+    position: relative;
+    cursor: pointer;
+}
+.menu > li:hover {
+    background-color: #FF3399;
+}

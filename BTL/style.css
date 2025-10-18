@@ -1,0 +1,437 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+body {
+    background-color:white;
+}
+header {
+  width: 100%;
+  display: flex;
+  background-color: #142b4f;
+}
+.logo {
+    /* display: flex; */
+    align-items: center;
+    gap:10px;
+    display:1;
+    background-image: url("./utc-logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    height:70px;
+
+}
+.title{
+    margin-left: 80px;
+    color:white;
+}
+.logo .title h1 {
+  font-size: 30px;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.logo .title p {
+    font-size: 15px;
+    margin-top: 3px;
+}
+.right-section {
+  /* display: flex; */
+  gap: 20px;
+  display: 1;
+  margin-left: 40rem;
+  margin-top: 1rem;
+  font-size: 20px;
+}
+.right-section a{
+    color:#fff;
+    margin-left: 10px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+.right-section .login {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+.login:hover{
+  color:#A6A6A6;
+}
+.flag {
+    margin-top: 10px;
+    width: 30px;
+    height: 20px;
+    border-radius: 2px;
+}
+.menu{
+  width:100%;
+  background-color: #9dbcf7;
+  display: flex;
+  justify-content: center;
+}
+.menu .timkiem{
+  width:100%;
+}
+.menu .timkiem ul {
+  display:flex;
+  list-style: none;
+  justify-content:space-evenly;
+  align-items: center;
+  width:100%;
+  padding:0 60px;
+  gap: 40px;
+  height: 40px;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    position:relative;
+    transition: 0.3s;
+}
+.timkiem a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0;
+  height:2px;
+  border-radius: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+.timkiem a:hover::after,
+.timkiem a.active::after {
+  width: 100%;
+}
+nav a:hover {
+    color: white;
+}
+.timkiem     a.active {
+  color: white;
+}
+.banner{
+  width:100%;
+  height:300px;
+  background-image: url("./library.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: scroll;
+  display:flex;
+  justify-content: center;
+  text-align: center;
+}
+.banner h1 {
+  font-size: 48px;
+  margin-top: 80px;
+  font-weight: bold;
+
+}
+
+.banner p {
+  font-size: 20px;
+  margin-top: 20px;
+}
+.layout {
+    display: flex;             
+    align-items: stretch;      
+    /* min-height: 100vh;           */
+}    
+.sidebar {
+    width: 260px;
+    /* background: linear-gradient(180deg, #1b3358, #0f2443); */
+    padding: 20px;
+    /* color: #fff; */
+    box-sizing: border-box;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 10px 0;
+}
+
+.sidebar a {
+    text-decoration: none;
+    /* color: #e6e9ef; */
+    display: block;
+    padding: 12px 20px;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.sidebar a i {
+    margin-right: 10px;
+    color: #ffcc00;
+}
+
+.sidebar a:hover {
+    /* background: #1d406a; */
+    color:white;
+    border-left: 4px solid #ffcc00;
+    background-color: #38589c;
+}
+
+.submenu {
+  margin-left: 20px;
+  margin-top: 5px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-left: 2px solid #4f6db8;
+  border-radius: 4px;
+  padding: 5px 10px;
+}
+
+.submenu li a {
+  font-size: 14px;
+  /* color: #dcdcdc; */
+  padding: 6px 8px;
+}
+
+.submenu li a:hover {
+  color: white;
+  background-color: #38589c;
+}
+
+.sidebar li:hover > .submenu {
+    display: block;
+}
+.main-area {
+    flex: 1;                    /* chiếm phần còn lại của layout */
+    background: #f4f6fa;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.content-1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* background: #1f3e6b; */
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+.content-1 input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+}
+
+.content-1 select {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    /* background: #fff; */
+}
+
+.content-1 button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #ffcc00;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.content-1 button:hover {
+    background: #ffc107;
+}
+
+.content-1 button.active {
+    background: #00aaff;
+    /* color: #fff; */
+}
+.content-2 {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.content-2 button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    /* background: #1b3a64; */
+    /* color: #fff; */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.content-2 button:hover {
+    background: #2a4f87;
+    color:white;
+}
+
+/* Section tài liệu */
+.section h2 {
+    margin-bottom: 15px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  position:relative;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 320px; 
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+.card img {
+  width: 100%;
+  height: 200px;        
+  object-fit: contain;     
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  background-color: #f4f6fa; 
+  display: block;
+  padding: 5px;           
+}
+.card h3 {
+  margin: 10px 10px 5px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+}
+
+.card p {
+  margin: 0 10px 15px;
+  color: #444;
+  font-size: 14px;
+}
+
+.card .tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 12px;
+  color: #fff;
+}
+
+.card .tag.new {
+    background: #00aaff;
+}
+
+.card .tag.hot {
+    background: #ff3300;
+}
+/*.search-box{
+    position:relative;
+    width:200px;
+}
+.search-box input{
+  width:100%;
+  box-sizing: border-box;
+}
+.search-box i{
+  position:absolute;
+  left:8px;
+  top:50%;
+  transform:translateY(-50%);
+  color:#888;
+  pointer-events: none;
+} */
+footer {
+  width:100%;
+  background-color: #142b4f;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  padding:0 10px;
+  box-sizing: border-box;
+}
+
+footer > div {
+  flex: 1;
+  min-width: 250px; 
+  /* margin: 10px 20px; */
+}
+.footer-left{
+  padding-top: 50px;
+}
+
+.footer-left img.logo {
+  width: 60px;
+  height:auto;
+  /* margin-bottom: 10px; */
+}
+.content-logo{
+  position:relative;
+  bottom:80px;
+}
+.footer-left h3 {
+  /* margin: 5px 0; */
+  padding-top:13px;
+  padding-left: 80px;
+}
+.footer-left p{
+  /* margin:4px 0; */
+  padding-top: 13px;
+ padding-left: 80px;
+}
+.footer-center{
+  text-align: center;
+  padding-top:40px;
+  font-size: 20px;;
+}
+.footer-right{
+  text-align: center;
+  padding-top: 50px;
+}
+.footer-center h4, .footer-right h4 {
+  /* margin-bottom: 10px; */
+  color: white;
+}
+
+.social-icons a {
+  display:inline-block;
+  color:white;
+  font-size: 25px;
+  margin: 0 8px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #1cbd92;
+  transform: scale(1.2);
+}
+
+.app-links img {
+  width: 130px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.app-links img:hover {
+  opacity: 0.8;
+}
